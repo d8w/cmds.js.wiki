@@ -10,7 +10,7 @@ Prerequisites
 Checkout the AutonCMDSWebGUI project in the Eclipse from the Auton SVN repository at
 ``` svn://svnhub.int.autonlab.org/psycho/auton/AutonCMDSWebGUI/trunk ```
 
-Install dependencies. Assume the project directory is ```~/workspace/AutonCMDSWebGUI```, do
+Install dependencies. Assuming the project directory is ```~/workspace/AutonCMDSWebGUI```, do
 ```
 $ cd ~/workspace/AutonCMDSWebGUI/war
 $ bower install # install all dependencies into cmds/bower_components
