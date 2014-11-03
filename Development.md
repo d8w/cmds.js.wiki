@@ -1,5 +1,6 @@
 ## Setup
 Prerequisites 
+* Java 1.7
 * Eclipse 4.3 or newer
 * GWT 2.5 or newer (Eclipse plug-in and SDK) [installation instruction](http://www.gwtproject.org/usingeclipse.html)
 * node.js 0.10.30 or newer ```# yum install nodejs.x86_64```
