@@ -27,5 +27,40 @@ http://127.0.0.1:8888/index.html#/carousel
 You can find a list of available widgets in ```app.js```.
 
 ## Launch cmds.js in OWF
+### Install OWF
+Download the package containing version 7.0.1 from http://www.ozoneplatform.org/download.html. We'll install it at ```~/apps/owf```. Create the directory if it doesn't exist already. Extract the content of the owf zip file and place them there.
+### Start OWF
+To launch OWF, do
+```
+~/apps/owf/apache-tomcat-7.0.21/bin/startup.sh
+```
+It opens port 8443(https) and 8080(http). We use https.
+
+Point your browser to ```https://localhost:8443/owf```. You can use this sample account to log in.
+```
+testAdmin1
+password
+```
+### Install CMDS widgets
+Start the cmds.js with https in Eclipse.
+
+Log into OWF as admin.
+
+Now we import the dashboard widget. 
+* Follow the instruction in section 1 at [Creating Widgets](https://github.com/ozoneplatform/owf/wiki/OWF-7-Administrator-Creating-and-Editing-Widgets).
+* Use the descriptor URL ```https://localhost:8888/cmds/dataset-carousel/descriptor/descriptor-localhost.html```
+* Grant the widget access to testAdmin1 by **Users -> Add -> testAdmin1 -> OK**
+* Finally, open the widget by clicking the widget in the launch menu.
+
+Repeat the above steps for the other widgets. Available widgets are
+
+Widget | Descriptor URL
+--- | ---
+Dashboard | ```https://localhost:8888/cmds/dataset-carousel/descriptor/descriptor-localhost.html```
+Massive screening | ```https://localhost:8888/cmds/massive-screening/descriptor/descriptor-localhost.html```
+Lift screening | ```https://localhost:8888/cmds/lift-screening/descriptor/descriptor-localhost.html```
+Pivot table | ```https://localhost:8888/cmds/pivot/descriptor/descriptor-localhost.html```
+Analysis | ```https://localhost:8888/cmds/analysis/descriptor/descriptor-localhost.html```
+
 ## Compilation
 ## Deployment
