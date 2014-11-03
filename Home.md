@@ -36,3 +36,9 @@ _**When filing a new bug, please include:**_
 * **cmds.js version** located at the bottom of the dashboard widget
 * **Any errors logged** in _Debug > Show Developer Tools_ - Console view
 
+## Requesting a feature
+File new feature requests as an issue, just like a bug.
+
+1. Go to our **[issue tracker on GitHub](https://github.com/d8w/cmds.js/issues)**
+1. Search for existing requests using the search field at the top of the page to see if it's already there.
+1. File a new feature request _with the label **feature request**_
