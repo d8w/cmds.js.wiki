@@ -26,7 +26,11 @@ http://127.0.0.1:8888/index.html#/carousel
 ```
 You can find a list of available widgets in ```app.js```.
 
+This only allows you to access an individual widget. To perform massive screening and other computation operations, you need to run cmds.js in OWF as described in the next section.
+
 ## Launch cmds.js in OWF
+This section describes loading the full stack of CMDS widgets in OWF.
+
 ### Install OWF
 Download the package containing version 7.0.1 from http://www.ozoneplatform.org/download.html. We'll install it at ```~/apps/owf```. Create the directory if it doesn't exist already. Extract the content of the owf zip file and place them there.
 ### Start OWF
