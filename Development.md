@@ -62,5 +62,8 @@ Lift screening | ```https://localhost:8888/cmds/lift-screening/descriptor/descri
 Pivot table | ```https://localhost:8888/cmds/pivot/descriptor/descriptor-localhost.html```
 Analysis | ```https://localhost:8888/cmds/analysis/descriptor/descriptor-localhost.html```
 
+### Troubleshooting
+1. Both the https of OWF and cmds.js are self signed and run on localhost. Proceed regardless of the browser security warning.
+2. You may encounter an issue where imported CMDS widgets are inaccessable (e.g. icons doesn't show in OWF). This is because OWF (port 8443) and cmds.js (port 8888) run on different port, and you'll need to accept the security risk for both. To resolve this, open a new tab and type in any cmds.js URL, such as ```https://127.0.0.1:8888/cmds/img/icon-640.png```.
 ## Compilation
 ## Deployment
