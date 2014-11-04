@@ -72,6 +72,7 @@ Analysis | ```https://localhost:8888/cmds/analysis/descriptor/descriptor-localho
 2. You may encounter an issue where imported CMDS widgets are inaccessable (e.g. icons doesn't show in OWF). This is because OWF (port 8443) and cmds.js (port 8888) run on different ports, and you'll need to accept the security risk for both. To resolve this, open a new tab and type in any cmds.js URL, such as ```https://127.0.0.1:8888/cmds/img/icon-640.png```.
 
 ## Compilation
+Install [gulp](#setup). Run the build script.
 ```
 $ cd ~/workspace/AutonCMDSWebGUI
 $ ./build.sh
