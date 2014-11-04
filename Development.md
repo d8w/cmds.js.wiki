@@ -72,5 +72,21 @@ Analysis | ```https://localhost:8888/cmds/analysis/descriptor/descriptor-localho
 2. You may encounter an issue where imported CMDS widgets are inaccessable (e.g. icons doesn't show in OWF). This is because OWF (port 8443) and cmds.js (port 8888) run on different ports, and you'll need to accept the security risk for both. To resolve this, open a new tab and type in any cmds.js URL, such as ```https://127.0.0.1:8888/cmds/img/icon-640.png```.
 
 ## Compilation
+```
+$ cd ~/workspace/AutonCMDSWebGUI
+$ ./build.sh
+```
+This creates cmds.war ready to be deployed in Tomcat.
 
 ## Deployment
+Copy the cmds.war to ~/apps/owf/apache-tomcat-7.0.21/webapps/. And fire up the Tomcat if it's not running already.
+
+Then install CMDS widgets in the same way described in [Install CMDS widgets]() with the following descriptor URLs.
+
+Widget | Descriptor URL
+--- | ---
+Dashboard | ```https://localhost:8443/cmds/cmds/dataset-carousel/descriptor/descriptor.html```
+Massive screening | ```https://localhost:8443/cmds/cmds/massive-screening/descriptor/descriptor.html```
+Lift screening | ```https://localhost:8443/cmds/cmds/lift-screening/descriptor/descriptor.html```
+Pivot table | ```https://localhost:8443/cmds/cmds/pivot/descriptor/descriptor.html```
+Analysis | ```https://localhost:8443/cmds/cmds/analysis/descriptor/descriptor.html```
