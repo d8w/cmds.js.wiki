@@ -7,7 +7,7 @@ Two steps:
 testAdmin1
 password
 ```
-Proceed regardless of the security risk.
+Accept the browser security warnings and proceed.
 
 ## Forwarding port 8443
 ### Linux/Mac
