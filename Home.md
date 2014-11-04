@@ -2,7 +2,7 @@
 Two steps:
 
 1. forward port 8443
-1. point your browser to ```https://localhost:8443/owf``` and log in with the following account
+1. point your browser to ```https://localhost:8443/owf``` and log in with the following credential
 ```
 testAdmin1
 password
