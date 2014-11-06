@@ -34,7 +34,7 @@ _**When filing a new bug, please include:**_
 * **What happens** when you follow the steps, and **what you expected to happen** instead.<br>Include the exact text of any error messages if applicable (or upload screenshots).
 * **OS version**
 * **Browser and its version**
-* **cmds.js version** located at the bottom of the dashboard widget
+* **cmds.js version** located at the bottom of the dashboard widget, e.g. v0.1.8490
 * **Any errors logged** in _Debug > Show Developer Tools_ - Console view
 
 ## Requesting a feature
