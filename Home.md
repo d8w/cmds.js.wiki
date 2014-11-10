@@ -17,8 +17,11 @@ ssh -L8443:compute-0-0.int.autonlab.org:8443 <your_auton_account>@lop1.autonlab.
 ### Windows
 Download PuTTY.exe from [http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)
 
+One time setup procedure
 ![screen shot 2014-11-10 at 1 51 41 pm](https://cloud.githubusercontent.com/assets/9220766/4981683/6e97f054-690b-11e4-9e98-90a34cdf6ef5.png)
 ![2f39290e-639e-11e4-9726-cc8292e14bfd](https://cloud.githubusercontent.com/assets/9220766/4981715/a2ad50b4-690b-11e4-81e4-59be6538f1e0.png)
+
+To forward the port, click on **cmdsjs-8443** and click on the **Load** button.
 
 ## How to file a bug
 
