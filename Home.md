@@ -25,7 +25,7 @@ Download PuTTY.exe from [http://the.earth.li/~sgtatham/putty/latest/x86/putty.ex
 1. Go to our **[issue tracker on GitHub](https://github.com/d8w/cmds.js/issues)**
 2. Search for existing issues using the search field at the top of the page
 3. File a new issue _including the info listed below_
-4. Thanks a ton for helping make Brackets higher quality!
+4. Thanks a ton for helping make cmds.js higher quality!
 
 _**When filing a new bug, please include:**_
 
