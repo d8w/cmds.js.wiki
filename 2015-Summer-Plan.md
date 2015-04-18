@@ -7,6 +7,7 @@ Develop a CMDS webapp that is
 
 #Features
 Add
+* Map widget
 * Lift screening
 * Highlight in the Pivot table
 * The alert window in the massive screening time series
