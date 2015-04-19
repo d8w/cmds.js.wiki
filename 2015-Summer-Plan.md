@@ -18,6 +18,8 @@ Enhance
 
 Extra
 * Remove the Ozone widget framework dependency
+* Bookmarkable
+* Forward/backward navigation
 
 #Testing
 * unit testing
