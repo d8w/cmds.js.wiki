@@ -6,14 +6,14 @@ Develop a CMDS webapp that is
 * User friendly: responsive, clean, intuitive.
 
 #Features
-Add
+New
 * Uploading tcube and csv files
 * Map widget
 * Lift screening
 * Highlight in the Pivot table
 * The alert window in the massive screening time series
 
-Enhance
+Enhancement
 * Pivot table rendering
 * Time series rendering
 
