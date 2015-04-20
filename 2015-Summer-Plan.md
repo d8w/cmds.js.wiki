@@ -25,6 +25,7 @@ Extra
 #Testing
 * unit testing
 * end-to-end testing
+* Benchmark
 
 #Documentation
 * Design and development documents
