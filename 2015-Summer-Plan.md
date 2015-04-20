@@ -25,6 +25,7 @@ Extra
 #Testing
 * unit testing
 * end-to-end testing
+* browser compatibility
 * Benchmark
 
 #Documentation
