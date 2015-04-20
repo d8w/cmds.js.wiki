@@ -7,6 +7,7 @@ Develop a CMDS webapp that is
 
 #Features
 Add
+* Uploading tcube and csv files
 * Map widget
 * Lift screening
 * Highlight in the Pivot table
