@@ -3,7 +3,7 @@ Develop a CMDS webapp that is
 * Feature rich
 * High performance
 * Reliable
-* User friendly: responsive, clean, intuitive, etc.
+* User friendly: responsive, clean, intuitive.
 
 #Features
 Add
