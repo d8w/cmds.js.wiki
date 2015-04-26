@@ -13,7 +13,7 @@ The section lists tutorials and API references used by the project.
   * [Tutorial](https://docs.angularjs.org/tutorial)
   * [API reference](https://docs.angularjs.org/api) Choose the right version.
 * Design
-  * [Material design online book](http://www.google.com/design/spec/material-design/introduction.html)
-  * [Typography online book](http://practicaltypography.com/index.html#toc)
+  * [Material design - an online book](http://www.google.com/design/spec/material-design/introduction.html)
+  * [Typography - an online book](http://practicaltypography.com/index.html#toc)
 * React
   * [Tutorial](https://facebook.github.io/react/docs/tutorial.html)
