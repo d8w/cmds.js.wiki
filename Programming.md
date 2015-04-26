@@ -8,7 +8,7 @@ This tool allows you to send JSON request to the CMDS and display the response f
 
 Resources
 ======
-The section lists tutorials and API reference used by the project.
+The section lists tutorials and API references used by the project.
 * Angularjs 
   * [Tutorial](https://docs.angularjs.org/tutorial)
   * [API reference](https://docs.angularjs.org/api) Choose the right version.
