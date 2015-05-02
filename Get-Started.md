@@ -44,9 +44,13 @@ Library | Description
 --- | ---
 [bootstrap](http://getbootstrap.com/css/) | Styling
 
-Unit Testing
+Testing
 ======
-[Angular unit testing](https://docs.angularjs.org/guide/unit-testing)
+Website | Description
+--- | ---
+[Angular unit testing](https://docs.angularjs.org/guide/unit-testing) | Official doc
+[Unit Testing Best Practices in AngularJS](http://andyshora.com/unit-testing-best-practices-angularjs.html) | What should I be testing and when should I be writing tests
+[How to mock AngularJS modules and inject them in your testacular tests?](http://southdesign.de/blog/mock-angular-js-modules-for-test-di.html) | Testability in angular is great, but sometimes you need to mock functionality. But how do you inject in in your tests? 
 
 Toolkit
 ======
