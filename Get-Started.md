@@ -30,7 +30,7 @@ Concept |   Description
 [View](https://docs.angularjs.org/guide/concepts#view) |    what the user sees (the DOM)
 [Data](https://docs.angularjs.org/guide/concepts#data) |Binding     sync data between the model and the view
 [Controller](https://docs.angularjs.org/guide/concepts#controller) |    the business logic behind views
-[Dependency](https://docs.angularjs.org/guide/concepts#dependency) |Injection   Creates and wires objects and functions
+[Dependency Injection](https://docs.angularjs.org/guide/concepts#di) |   Creates and wires objects and functions
 [Injector](https://docs.angularjs.org/guide/concepts#injector) |    dependency injection container
 [Module](https://docs.angularjs.org/guide/concepts#module) |    a container for the different parts of an app including controllers, services, filters, directives which configures the Injector
 [Service](https://docs.angularjs.org/guide/concepts#service) |  reusable business logic independent of views
