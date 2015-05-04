@@ -1,5 +1,13 @@
 You need in-depth knowledge of the following technologies to develop and maintain cmds.js.
 
+###Table of Contents
+1. [Javascript](#Javascript)
+1. [Angular](#Angular)
+1. [Styling](#Styling)
+1. [Testing](#Testing)
+1. [Toolkit](#Toolkit)
+1. [UX](#UX)
+
 Javascript
 =======
 cmds.js builds on top of AngualrJS 1.x platform. Besides it also uses the following javascript libraries
