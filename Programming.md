@@ -15,5 +15,6 @@ The section lists tutorials and API references used by the project.
 * Design
   * [Material design - an online book](http://www.google.com/design/spec/material-design/introduction.html)
   * [Typography - an online book](http://practicaltypography.com/index.html#toc)
+  * [The Psychology of UX](http://www.methodsandtools.com/archive/archive.php?id=126)
 * React
   * [Tutorial](https://facebook.github.io/react/docs/tutorial.html)
