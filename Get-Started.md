@@ -71,7 +71,7 @@ Tool | Description
 
 UX
 ======
-An important yet under-explored(by me) territory
+An important yet under-explored(to me) territory
 
 Wiki/Programming/Resources/[Design](https://github.com/d8w/cmds.js/wiki/Programming#resources)
  
