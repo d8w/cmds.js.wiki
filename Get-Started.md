@@ -1,12 +1,12 @@
 You need in-depth knowledge of the following technologies to develop and maintain cmds.js.
 
 ###Table of Contents
-1. [Javascript](#Javascript)
-1. [Angular](#Angular)
-1. [Styling](#Styling)
-1. [Testing](#Testing)
-1. [Toolkit](#Toolkit)
-1. [UX](#UX)
+1. [Javascript](#javascript)
+1. [Angular](#angular)
+1. [Styling](#styling)
+1. [Testing](#testing)
+1. [Toolkit](#toolkit)
+1. [UX](#ux)
 
 Javascript
 =======
