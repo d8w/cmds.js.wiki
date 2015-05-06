@@ -18,3 +18,7 @@ The section lists tutorials and API references used by the project.
   * The Psychology of UX [Part1](http://www.methodsandtools.com/archive/archive.php?id=126) [Part2](http://www.methodsandtools.com/archive/psychologyux.php)
 * React
   * [Tutorial](https://facebook.github.io/react/docs/tutorial.html)
+
+Mobile-Friendly Test
+======
+[by Google](https://www.google.com/webmasters/tools/mobile-friendly)
