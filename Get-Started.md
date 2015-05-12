@@ -2,7 +2,7 @@ You need in-depth knowledge of the following technologies to develop and maintai
 
 ###Table of Contents
 1. [Javascript](#javascript)
-1. [Angular](#angular)
+1. [AngularJS](#angular)
 1. [Styling](#styling)
 1. [Testing](#testing)
 1. [Toolkit](#toolkit)
@@ -24,7 +24,7 @@ Library | Description
 [angular-mocks](https://docs.angularjs.org/api/ngMock) | Server side function mockup for unit testing
 [ng-csv](https://github.com/asafdav/ng-csv) | Export to csv
 
-Angular
+AngularJS
 ======
 Concept |   Description
 --- | ---
