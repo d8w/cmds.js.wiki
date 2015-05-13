@@ -1,8 +1,8 @@
 ## Setup
 Prerequisites 
-* Java 1.7
+* Java 1.8+
 * Eclipse 4.3 or newer
-* GWT 2.5 or newer (Eclipse plug-in and SDK) [installation instruction](http://www.gwtproject.org/usingeclipse.html)
+* GWT 2.7+ (Eclipse plug-in and SDK) [installation instruction](http://www.gwtproject.org/usingeclipse.html)
 * node.js 0.10.30 or newer ```# yum install nodejs.x86_64```
 * npm 2.1.4 or newer ```# yum install npm``` then ```# npm install -g npm ```
 * bower 1.3.9 or newer ```# npm install -g bower```
