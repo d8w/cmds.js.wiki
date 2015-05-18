@@ -46,6 +46,11 @@ Point your browser to ```https://localhost:8443/owf```. You can use this sample 
 testAdmin1
 password
 ```
+### Shutdown OWF
+To shutdown OWF, do
+```
+~/apps/owf/apache-tomcat-7.0.21/bin/shutdown.sh
+```
 ### Install CMDS widgets
 Start the cmds.js with https in Eclipse.
 
