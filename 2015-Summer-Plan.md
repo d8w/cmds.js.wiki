@@ -26,7 +26,8 @@ Extra
 * unit testing
 * end-to-end testing
 * browser compatibility
-* Benchmark
+* concurrent testing (multiple users use the application simultaneously)
+* benchmark
 
 #Documentation
 * Design and development documents
